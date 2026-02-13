@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial,  sans-serif;
+}
+body{
+    background:var(--bg) ;
+    color: var(--text);
+    transition: 0.4s;
+}
+/*NAVBAR*/
+
+header{
+    padding: 20px 60px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #666;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    color: #666;
+}
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+    color: rgb(11, 9, 7);
+}
+
+/* Hero section*/
+
+.hero{
+    text-align: center;
+    margin-top: 80px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    margin: auto;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #4f46e5;
+
+}
+.profile-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero h1{
+    margin-top: 10px;
+    padding: 6px 16px;
+    background: #4f46e5;
+    color: white;
+    border-radius: 20px;
+    font-size: 14px;
+    
+    
+    
+}
+.badge{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 16px;
+    background: var(--primary);
+    color: white;
+    border-radius: 20px;
+    font-size: 14px;
+
+}
+
+.hero p {
+    margin-top: 15px;
+    color: #555;
+    font-weight: 500;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+:root{
+    --bg:#f8f9fc;
+    --text: #111;
+    --card:#ffffff;
+    --primary: #4f46e5;
+}
+
+.dark{
+    --bg:#101d55;
+    -text:#f8fafc;
+    -card:#1d2c45;
+    backgound: linear-gradient( 135deg,#020617,#0f172a)
+
+}
+.toggle {
+    border: none;
+    background: var(--primary);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* smooth animation*/
+
+/* hover animation*/
+
+nav a:hover{
+    color:var(--primary);
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* smooth motion*/
+
+.btn, nav a{
+ transition: 0.3s ease;
+}
+
+/* fade-in effect on load*/
+.hero{
+    animation: fadeup 1s ease;
+}
+
+@keyframe fadeup{ /* @keyframes=tell browser how to move*/
+    from{
+        opacity:0;
+        transform:translateY(40px);
+        }
+          to{
+            opacity:1
+            transform: translateY(0);
+          }
+}
+@media (max-width: 768px) {  /* @media="when screen becomes small*/
+    nav {
+        flex-direction: column;
+        gap:15px;
+    }
+    nav ul {
+    flex-direction: column;
+    gap:15px;
+   }
+
+.hero h1{
+    font-size: 28px;
+   }
+.profile-img {
+    width:120px;
+    height:120px;
+    }
+    .projects,
+    .skills{
+        padding: 60px 20px;
+    }
+}
+.projects{
+    padding:80px 60px;
+    text-align: cente;
+    margin-top: 20px;
+}
+
+.projects h2{
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.project-grid{
+    display: grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr))
+    gap: 25px;
+ }
+
+ .card{
+    background: var(--card);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    transition: 0.3s;
+ }
+
+ .card:hover{
+    transform: translateY(10px);
+ }
+
+ .skills{
+    padding: 80px 60px;
+    max-width: 700px;
+    margin: auto;
+ }
+ .skills h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+ .skill{
+    margin-bottom: 25px;
+  }
+  .skill span{
+    font-weight: bold;
+  }
+
+  .bar{
+    background: #ddd;
+    height: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 8px;
+  }
+  .fill{
+    height: 100%;
+    background: var(--primary);
+    width: 0;
+    animation: load 1.5s forwards;
+  }
+
+  .html{ width:90%; }
+  .css { width: 85%;}
+  .js { width: 70%;}
+
+  .contact{
+    text-align: center;
+    padding: 80px 20px;
+  }
+
+  .contact h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  .contact p{
+    color: #666;
+  }
+  .contact-links {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  .contact-links a {
+    text-decoration: none;
+    background: var(--primary);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
+  }
+  .contact-links a:hover{
+    transform: scale(1.1)
+  }
+
+  section {
+    margin-top:80px;
+  }
+  html{
+    scroll-behaviour:smooth;
+  }
